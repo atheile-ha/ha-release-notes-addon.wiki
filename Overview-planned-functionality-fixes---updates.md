@@ -7,6 +7,7 @@
 * Widget fixes: Widget should only have the possibility to show but not edit anything. Standard view should be only latest release in minimized or extended form. Via button beneath "loading further releases" the rest of the release list should be shown (but only view not edit)
 * Changing "Bearbeiten" button to smaller icon with pencil
 * When adding additional entry in category, new entry should be added at the top of the list instead of the bottom
+* Optimized behavior for known bugs: e.g. When existing bug from release 2 is documented to be solved in release 5, it should be automatically removed from any released higher than 5, if it was accidently added there by re-filing the fix release later (requires bug-ID management)
 
 
 **Considered features backlog without fixed timing:**
